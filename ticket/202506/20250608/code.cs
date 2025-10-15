@@ -1,0 +1,1 @@
+Iif(IsNullOrEmpty([NLap]),'Ngày.... tháng....năm.... '  , Concat('Ngày ', GetDay([NLap]),' tháng ',GetMonth([NLap]),' năm ',GetYear([NLap])))

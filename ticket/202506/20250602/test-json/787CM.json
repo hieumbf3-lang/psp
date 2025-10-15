@@ -1,0 +1,734 @@
+{
+  "elements": [
+    {
+      "body": {
+        "rows": [
+          {
+            "cols": [
+              {
+                "id": "infohdon",
+                "body": {
+                  "rows": [
+                    {
+                      "cols": [
+                        {
+                          "id": "cctbao_id",
+                          "name": "cctbao_id",
+                          "view": "text",
+                          "label": "cctbao_id",
+                          "hidden": true
+                        },
+                        {
+                          "id": "nlap",
+                          "name": "nlap",
+                          "view": "datepicker",
+                          "label": "Ngày hóa đơn"
+                        },
+                        {
+                          "id": "shdon",
+                          "css": "mcls_readonly_text",
+                          "name": "shdon",
+                          "view": "text",
+                          "label": "Số HĐ",
+                          "readonly": true
+                        }
+                      ]
+                    },
+                    {
+                      "cols": [
+                        {
+                          "id": "khieu",
+                          "css": "mcls_readonly_text",
+                          "name": "khieu",
+                          "view": "text",
+                          "label": "Ký hiệu",
+                          "readonly": true,
+                          "attributes": { "maxlength": 7 }
+                        },
+                        {
+                          "id": "sdhang",
+                          "name": "sdhang",
+                          "view": "text",
+                          "label": "_(Số đơn hàng)"
+                        }
+                      ]
+                    },
+                    {
+                      "cols": [
+                        {
+                          "id": "dvtte",
+                          "name": "dvtte",
+                          "view": "combo",
+                          "label": "Mã tiền tệ",
+                          "value": "VND"
+                        },
+                        {
+                          "id": "docngoaitetv",
+                          "name": "docngoaitetv",
+                          "view": "checkbox",
+                          "label": "Đọc ngoại tệ Tiếng Việt",
+                          "value": 1,
+                          "width": 180,
+                          "hidden": true,
+                          "labelWidth": 150
+                        },
+                        {
+                          "id": "tgia",
+                          "name": "tgia",
+                          "type": "number",
+                          "view": "text",
+                          "label": "Tỷ giá",
+                          "value": 1
+                        }
+                      ]
+                    },
+                    {
+                      "id": "htttoan",
+                      "name": "htttoan",
+                      "view": "combo",
+                      "label": "HT thanh toán",
+                      "value": "Tiền mặt/Chuyển khoản"
+                    },
+                    {
+                      "cols": [
+                        {
+                          "id": "TTKhac_so_ghe",
+                          "name": "TTKhac_so_ghe",
+                          "view": "text",
+                          "label": "Số ghế"
+                        },
+                        {
+                          "id": "TTKhac_so_xe",
+                          "name": "TTKhac_so_xe",
+                          "view": "text",
+                          "label": "Số xe"
+                        }
+                      ]
+                    },
+                    {
+                      "cols": [
+                        {
+                          "id": "TTKhac_xuat_ben",
+                          "name": "TTKhac_xuat_ben",
+                          "view": "text",
+                          "label": "Xuất bến"
+                        },
+                        {
+                          "id": "TTKhac_ngay_khoi_hanh",
+                          "name": "TTKhac_ngay_khoi_hanh",
+                          "view": "text",
+                          "label": "Ngày khởi hành"
+                        }
+                      ]
+                    },
+                    {
+                      "cols": [
+                        {
+                          "id": "tudongtinhtien",
+                          "name": "tudongtinhtien",
+                          "view": "checkbox",
+                          "label": "Tự động tính tiền",
+                          "width": 200
+                        },
+                        {
+                          "id": "lblTinhtien",
+                          "css": { "color": "red" },
+                          "view": "label",
+                          "label": "Lưu ý: Chức năng tự động tính tiền đã tắt. Hóa đơn sẽ không được tự động tính toán theo công thức",
+                          "hidden": true
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "view": "fieldset",
+                "label": "Thông tin hóa đơn"
+              },
+              {
+                "id": "infokhang",
+                "body": {
+                  "rows": [
+                    {
+                      "cols": [
+                        {
+                          "id": "mnmua",
+                          "name": "mnmua",
+                          "view": "text",
+                          "label": "Mã khách hàng",
+                          "editor": "textsearch",
+                          "suggest": {
+                            "body": {
+                              "scroll": true,
+                              "columns": [
+                                { "id": "id", "header": "id", "hidden": true },
+                                {
+                                  "id": "code",
+                                  "width": 120,
+                                  "header": "code"
+                                },
+                                { "id": "name", "width": 350, "header": "name" }
+                              ],
+                              "datatype": "json",
+                              "autoheight": false
+                            },
+                            "view": "gridsuggest",
+                            "columnName": "code"
+                          }
+                        },
+                        {
+                          "id": "mst",
+                          "name": "mst",
+                          "view": "search",
+                          "label": "Mã số thuế"
+                        }
+                      ]
+                    },
+                    {
+                      "cols": [
+                        {
+                          "id": "tnmua",
+                          "name": "tnmua",
+                          "view": "text",
+                          "label": "_(Tên người mua)"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "ten",
+                      "name": "ten",
+                      "view": "text",
+                      "label": "Tên đơn vị"
+                    },
+                    {
+                      "id": "TTKhac_tendonvi",
+                      "name": "TTKhac_tendonvi",
+                      "view": "text",
+                      "label": "Tên đơn vị",
+                      "hidden": true
+                    },
+                    {
+                      "cols": [
+                        {
+                          "id": "cmndmua",
+                          "name": "cmndmua",
+                          "view": "text",
+                          "label": "Căn cước công dân"
+                        },
+                        {
+                          "id": "email",
+                          "name": "email",
+                          "view": "text",
+                          "label": "Email"
+                        },
+                        {
+                          "id": "sdtnmua",
+                          "name": "sdtnmua",
+                          "view": "text",
+                          "label": "Số điện thoại"
+                        }
+                      ]
+                    },
+                    {
+                      "cols": [
+                        {
+                          "id": "dchi",
+                          "name": "dchi",
+                          "view": "text",
+                          "label": "Địa chỉ"
+                        }
+                      ]
+                    },
+                    {
+                      "cols": [
+                        {
+                          "id": "is_save_customer_info",
+                          "view": "checkbox",
+                          "checkValue": 1,
+                          "uncheckValue": 0,
+                          "labelWidth": 150,
+                          "label": "Lưu dữ liệu khách hàng",
+                          "name": "is_save_customer_info"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "TTKhac_dchi",
+                      "name": "TTKhac_dchi",
+                      "view": "text",
+                      "label": "Tên đơn vị",
+                      "hidden": true
+                    }
+                  ]
+                },
+                "view": "fieldset",
+                "label": "Thông tin khách hàng"
+              }
+            ]
+          },
+          {
+            "id": "textGhiChu",
+            "name": "textGhiChu",
+            "view": "label",
+            "value": "test trong dó thì ta có ",
+            "hidden": true,
+            "template": "<span style='color: red;font-size: 15px;'>#value# </span>"
+          },
+          {
+            "id": "tab_replace",
+            "view": "tabview",
+            "cells": [{ "id": "detail_tab" }, { "id": "phi_tab" }],
+            "tabbar": { "width": 400 },
+            "scrollX": true,
+            "borderless": true
+          },
+          {
+            "cols": [
+              {
+                "rows": [
+                  {
+                    "css": "lblTongtien",
+                    "view": "label",
+                    "label": "Loại thuế"
+                  },
+                  {
+                    "css": "lblSubTongtien",
+                    "view": "label",
+                    "label": " + Tổng cộng hàng hóa, dịch vụ",
+                    "height": 22
+                  },
+                  {
+                    "css": "lblSubTongtien",
+                    "view": "label",
+                    "label": "Thuế suất 10%",
+                    "height": 22
+                  },
+                  {
+                    "css": "lblSubTongtien",
+                    "view": "label",
+                    "label": "Thuế suất 5%",
+                    "height": 22
+                  },
+                  {
+                    "css": "lblSubTongtien",
+                    "view": "label",
+                    "label": "Thuế suất 0%",
+                    "height": 22
+                  },
+                  {
+                    "css": "lblSubTongtien",
+                    "view": "label",
+                    "label": "Thuế suất khác",
+                    "height": 22
+                  },
+                  {
+                    "css": "lblSubTongtien",
+                    "view": "label",
+                    "label": "Không chịu thuế GTGT",
+                    "height": 22
+                  },
+                  {
+                    "css": "lblSubTongtien",
+                    "view": "label",
+                    "label": "Không kê khai, tính nộp thuế GTGT",
+                    "height": 22
+                  },
+                  {},
+                  {},
+                  {}
+                ]
+              },
+              {
+                "rows": [
+                  {
+                    "css": "lblTongtien",
+                    "view": "label",
+                    "label": "Thành tiền trước thuế"
+                  },
+                  {
+                    "id": "tgtcthue10",
+                    "css": "txtTongtien",
+                    "name": "tgtcthue10",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtcthue5",
+                    "css": "txtTongtien",
+                    "name": "tgtcthue5",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtcthue0",
+                    "css": "txtTongtien",
+                    "name": "tgtcthue0",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtcthuek",
+                    "css": "txtTongtien",
+                    "name": "tgtcthuek",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtcthuekct",
+                    "css": "txtTongtien",
+                    "name": "tgtcthuekct",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtcthuekkk",
+                    "css": "txtTongtien",
+                    "name": "tgtcthuekkk",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {},
+                  {},
+                  {}
+                ]
+              },
+              {
+                "rows": [
+                  {
+                    "css": "lblTongtien",
+                    "view": "label",
+                    "label": "Tiền chiết khấu"
+                  },
+                  {
+                    "id": "ttcktmai10",
+                    "css": "txtTongtien",
+                    "name": "ttcktmai10",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "ttcktmai5",
+                    "css": "txtTongtien",
+                    "name": "ttcktmai5",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "ttcktmai0",
+                    "css": "txtTongtien",
+                    "name": "ttcktmai0",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "ttcktmaik",
+                    "css": "txtTongtien",
+                    "name": "ttcktmaik",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "ttcktmaikct",
+                    "css": "txtTongtien",
+                    "name": "ttcktmaikct",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "ttcktmaikkk",
+                    "css": "txtTongtien",
+                    "name": "ttcktmaikkk",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {},
+                  {},
+                  {}
+                ]
+              },
+              {
+                "rows": [
+                  {
+                    "css": "lblTongtien",
+                    "view": "label",
+                    "label": "Tiền thuế",
+                    "format": "fmNumber"
+                  },
+                  {
+                    "id": "tgtthue10",
+                    "css": "txtTongtien",
+                    "name": "tgtthue10",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtthue5",
+                    "css": "txtTongtien",
+                    "name": "tgtthue5",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtthue0",
+                    "css": "txtTongtien",
+                    "name": "tgtthue0",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtthuek",
+                    "css": "txtTongtien",
+                    "name": "tgtthuek",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtthuekct",
+                    "css": "txtTongtien",
+                    "name": "tgtthuekct",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtthuekkk",
+                    "css": "txtTongtien",
+                    "name": "tgtthuekkk",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "view": "label",
+                    "label": "Chiết khấu thương mại",
+                    "labelAlign": "right",
+                    "labelPosition": "top"
+                  },
+                  {
+                    "view": "label",
+                    "label": "Tổng tiền phí/lệ phí",
+                    "labelAlign": "right",
+                    "labelPosition": "top"
+                  },
+                  {
+                    "view": "label",
+                    "label": "Thành tiền",
+                    "labelAlign": "right",
+                    "labelPosition": "top"
+                  }
+                ]
+              },
+              {
+                "rows": [
+                  {
+                    "css": "lblTongtien",
+                    "view": "label",
+                    "label": "Tổng tiền sau thuế"
+                  },
+                  {
+                    "id": "tgtttbso10",
+                    "css": "txtTongtien",
+                    "name": "tgtttbso10",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtttbso5",
+                    "css": "txtTongtien",
+                    "name": "tgtttbso5",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtttbso0",
+                    "css": "txtTongtien",
+                    "name": "tgtttbso0",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtttbsok",
+                    "css": "txtTongtien",
+                    "name": "tgtttbsok",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtttbsokct",
+                    "css": "txtTongtien",
+                    "name": "tgtttbsokct",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  },
+                  {
+                    "id": "tgtttbsokkk",
+                    "css": "txtTongtien",
+                    "name": "tgtttbsokkk",
+                    "view": "text",
+                    "format": "fmNumber",
+                    "height": 22,
+                    "readonly": true
+                  }
+                ]
+              }
+            ],
+            "hidden": true
+          },
+          {
+            "cols": [
+              {
+                "id": "ttcktmai",
+                "css": "txtTongtien",
+                "name": "ttcktmai",
+                "view": "text",
+                "format": "fmNumber",
+                "readonly": true
+              },
+              {
+                "id": "tgtcthue",
+                "css": "txtTongtien",
+                "name": "tgtcthue",
+                "view": "text",
+                "format": "fmNumber",
+                "readonly": true
+              },
+              {
+                "id": "tgtthue",
+                "css": "txtTongtien",
+                "name": "tgtthue",
+                "view": "text",
+                "format": "fmNumber",
+                "readonly": true
+              },
+              {
+                "id": "tgtttbso",
+                "css": "txtTongtien",
+                "name": "tgtttbso",
+                "view": "text",
+                "format": "fmNumber",
+                "readonly": true
+              }
+            ]
+          },
+          {
+            "cols": [
+              {
+                "id": "tkcktmn",
+                "name": "tkcktmn",
+                "view": "text",
+                "width": 600,
+                "editor": "numeric",
+                "format": "fmNumber",
+                "labelWidth": 200
+              },
+              {
+                "id": "tgtphi",
+                "name": "tgtphi",
+                "view": "text",
+                "value": 0,
+                "format": "fmNumber",
+                "readonly": true
+              }
+            ]
+          },
+          {
+            "cols": [
+              {
+                "id": "tgtkhac",
+                "name": "tgtkhac",
+                "view": "text",
+                "value": 0,
+                "format": "fmNumber"
+              },
+              {
+                "id": "tgtkcthue",
+                "name": "tgtkcthue",
+                "view": "text",
+                "value": 0,
+                "format": "fmNumber"
+              }
+            ],
+            "hidden": true
+          },
+          {
+            "id": "tgtttbso_last",
+            "name": "tgtttbso_last",
+            "view": "text",
+            "format": "fmNumber",
+            "readonly": true
+          },
+          {
+            "cols": [
+              {
+                "view": "label",
+                "label": "Đọc tiền bằng chữ:",
+                "width": 140,
+                "height": 22
+              },
+              {
+                "id": "tgtttbchu",
+                "name": "tgtttbchu",
+                "view": "text",
+                "height": 22,
+                "readonly": true
+              }
+            ]
+          },
+          {
+            "id": "lblCanhbao",
+            "css": { "color": "red", "text_align": "right" },
+            "view": "label",
+            "label": "Lưu ý: Số thành tiền đang bị lệch!",
+            "hidden": true
+          }
+        ],
+        "paddingX": 18
+      },
+      "view": "scrollview",
+      "scroll": "y"
+    }
+  ]
+}

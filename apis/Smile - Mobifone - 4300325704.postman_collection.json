@@ -1,0 +1,463 @@
+{
+	"info": {
+		"_postman_id": "62573332-bcb4-4121-afef-1b156ba9eaee",
+		"name": "Smile - Mobifone - 4300325704",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "1141811",
+		"_collection_link": "https://mobifone3psp.postman.co/workspace/mobifone3_psp~613daf3d-2972-4236-be97-dec1275c1484/collection/1141811-62573332-bcb4-4121-afef-1b156ba9eaee?action=share&source=collection_link&creator=1141811"
+	},
+	"item": [
+		{
+			"name": "Đăng Nhập",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				},
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"username\": \"4300325704\",\r\n    \"password\": \"Phudien@2025\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{api_url}}/Account/Login",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Account",
+						"Login"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Account/Login' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -H 'Content-Type: application/x-www-form-urlencoded' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; _ga_8KNV1X0RXF=GS2.1.s1751276266$o11$g1$t1751276775$j11$l0$h0' \\\r\n  -H 'Origin: https://4300372775.mobifoneinvoice.vn' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  --data-raw 'username=4300372775&password=Ab123456%24&ma_dvcs=&is_sso_login=0'"
+			},
+			"response": []
+		},
+		{
+			"name": "Lấy DS Mã Hóa Đơn - refId=RF00059",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP;vi",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "{{api_url}}/System/GetDataReferencesByRefId?refId=RF00059",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"System",
+						"GetDataReferencesByRefId"
+					],
+					"query": [
+						{
+							"key": "refId",
+							"value": "RF00059"
+						}
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/System/GetDataByReferencesId?id=2e793e37-59c8-4b22-9736-68767b9a02c7' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear WWMzb0tYQUg5WmNXZlFBVFN4eFNWL2dyLzQvbWdmV3JMbm9jNFRtbG9FRT06NDMwMDM3Mjc3NTo2Mzg4Njg5ODgzNzg2NDQ3MTM6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; appCookie={%22access_token%22:%22WWMzb0tYQUg5WmNXZlFBVFN4eFNWL2dyLzQvbWdmV3JMbm9jNFRtbG9FRT06NDMwMDM3Mjc3NTo2Mzg4Njg5ODgzNzg2NDQ3MTM6VlA=%22%2C%22refresh_token%22:%227cefdb74-c3d3-473a-b66b-0bc4133ef117%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751276785}; _ga_8KNV1X0RXF=GS2.1.s1751276266$o11$g1$t1751277028$j58$l0$h0' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"'"
+			},
+			"response": []
+		},
+		{
+			"name": "Tạo Hóa Đơn /hoadonSaveChange (web)",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"editmode\": 1,\r\n    \"data\": [\r\n        {\r\n            \"cctbao_id\": \"14a0cd2c-2bf5-4f24-b7d3-ab5d3e61e96a\",\r\n            \"nlap\": \"2025-07-01 00:00\",\r\n            \"shdon\": \"\",\r\n            \"khieu\": \"2C25TAA\",\r\n            \"sdhang\": \"\",\r\n            \"hddckptquan\": 0,\r\n            \"dvtte\": \"VND\",\r\n            \"docngoaitetv\": 0,\r\n            \"tgia\": \"1\",\r\n            \"htttoan\": \"Tiền mặt/Chuyển khoản\",\r\n            \"stknban\": \"\",\r\n            \"tnhban\": \"\",\r\n            \"mchang\": \"\",\r\n            \"tchang\": \"\",\r\n            \"tudongtinhtien\": 1,\r\n            \"giamthuebanhang20\": 0,\r\n            \"mnmua\": \"\",\r\n            \"mst\": \"\",\r\n            \"tnmua\": \"\",\r\n            \"email\": \"\",\r\n            \"ten\": \"\",\r\n            \"dchi\": \"\",\r\n            \"mdvqhnsach_mua\": \"\",\r\n            \"stknmua\": \"\",\r\n            \"tnhmua\": \"\",\r\n            \"cmndmua\": \"\",\r\n            \"shchieu\": \"\",\r\n            \"sdtnmua\": \"\",\r\n            \"is_save_customer_info\": 0,\r\n            \"textGhiChu\": \"test trong dó thì ta có \",\r\n            \"tgtcthue10\": 0,\r\n            \"tgtcthue5\": 0,\r\n            \"tgtcthue0\": 0,\r\n            \"tgtcthuek\": 0,\r\n            \"tgtcthuekct\": 0,\r\n            \"tgtcthuekkk\": 0,\r\n            \"ttcktmai10\": 0,\r\n            \"ttcktmai5\": 0,\r\n            \"ttcktmai0\": 0,\r\n            \"ttcktmaik\": 0,\r\n            \"ttcktmaikct\": 0,\r\n            \"ttcktmaikkk\": 0,\r\n            \"tgtthue10\": 0,\r\n            \"tgtthue5\": 0,\r\n            \"tgtthue0\": 0,\r\n            \"tgtthuek\": 0,\r\n            \"tgtthuekct\": 0,\r\n            \"tgtthuekkk\": 0,\r\n            \"tgtttbso10\": 0,\r\n            \"tgtttbso5\": 0,\r\n            \"tgtttbso0\": 0,\r\n            \"tgtttbsok\": 0,\r\n            \"tgtttbsokct\": 0,\r\n            \"tgtttbsokkk\": 0,\r\n            \"ttcktmai\": 0,\r\n            \"tgtcthue\": 0,\r\n            \"tgtthue\": 0,\r\n            \"tgtttbso\": 0,\r\n            \"tkcktmn\": 0,\r\n            \"tgtphi\": 0,\r\n            \"tienthuegtgtgiam\": 0,\r\n            \"tgtkhac\": 0,\r\n            \"tgtttbso_last\": 0,\r\n            \"tgtttbchu\": \"Không đồng.\",\r\n            \"hoadon68_khac\": [\r\n                {\r\n                    \"data\": []\r\n                }\r\n            ],\r\n            \"details\": [\r\n                {\r\n                    \"data\": [\r\n                        {\r\n                            \"id\": 1751352298646,\r\n                            \"stt\": 1,\r\n                            \"ma\": \"\",\r\n                            \"kmai\": \"1\",\r\n                            \"tiletienthuegtgtgiam\": \"0\",\r\n                            \"ten\": \"Test\",\r\n                            \"sluong\": 1,\r\n                            \"dgia\": 0,\r\n                            \"thtien\": 0,\r\n                            \"tlckhau\": 0,\r\n                            \"stckhau\": 0,\r\n                            \"tienthuegtgtgiam\": 0,\r\n                            \"tthue\": 0,\r\n                            \"tgtien\": 0\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"hoadon68_phi\": [\r\n                {\r\n                    \"data\": []\r\n                }\r\n            ],\r\n            \"is_hdcma\": 1\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{api_url}}/Invoice68/hoadonSaveChange",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Invoice68",
+						"hoadonSaveChange"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Invoice68/hoadonSaveChange' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -H 'Content-type: application/json' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; _ga_8KNV1X0RXF=GS2.1.s1751352296$o14$g0$t1751352296$j60$l0$h0; appCookie={%22access_token%22:%22aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=%22%2C%22refresh_token%22:%22ecad71e7-8c2a-44d0-bbf7-016169e9dd7a%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751352300}' \\\r\n  -H 'Origin: https://4300372775.mobifoneinvoice.vn' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  --data-raw '{\"editmode\":1,\"data\":[{\"cctbao_id\":\"14a0cd2c-2bf5-4f24-b7d3-ab5d3e61e96a\",\"nlap\":\"2025-07-01 00:00\",\"shdon\":\"\",\"khieu\":\"2C25TAA\",\"sdhang\":\"\",\"hddckptquan\":0,\"dvtte\":\"VND\",\"docngoaitetv\":0,\"tgia\":\"1\",\"htttoan\":\"Tiền mặt/Chuyển khoản\",\"stknban\":\"\",\"tnhban\":\"\",\"mchang\":\"\",\"tchang\":\"\",\"tudongtinhtien\":1,\"giamthuebanhang20\":0,\"mnmua\":\"\",\"mst\":\"\",\"tnmua\":\"\",\"email\":\"\",\"ten\":\"\",\"dchi\":\"\",\"mdvqhnsach_mua\":\"\",\"stknmua\":\"\",\"tnhmua\":\"\",\"cmndmua\":\"\",\"shchieu\":\"\",\"sdtnmua\":\"\",\"is_save_customer_info\":0,\"textGhiChu\":\"test trong dó thì ta có \",\"tgtcthue10\":0,\"tgtcthue5\":0,\"tgtcthue0\":0,\"tgtcthuek\":0,\"tgtcthuekct\":0,\"tgtcthuekkk\":0,\"ttcktmai10\":0,\"ttcktmai5\":0,\"ttcktmai0\":0,\"ttcktmaik\":0,\"ttcktmaikct\":0,\"ttcktmaikkk\":0,\"tgtthue10\":0,\"tgtthue5\":0,\"tgtthue0\":0,\"tgtthuek\":0,\"tgtthuekct\":0,\"tgtthuekkk\":0,\"tgtttbso10\":0,\"tgtttbso5\":0,\"tgtttbso0\":0,\"tgtttbsok\":0,\"tgtttbsokct\":0,\"tgtttbsokkk\":0,\"ttcktmai\":0,\"tgtcthue\":0,\"tgtthue\":0,\"tgtttbso\":0,\"tkcktmn\":0,\"tgtphi\":0,\"tienthuegtgtgiam\":0,\"tgtkhac\":0,\"tgtttbso_last\":0,\"tgtttbchu\":\"Không đồng.\",\"hoadon68_khac\":[{\"data\":[]}],\"details\":[{\"data\":[{\"id\":1751352298646,\"stt\":1,\"ma\":\"\",\"kmai\":\"1\",\"tiletienthuegtgtgiam\":\"0\",\"ten\":\"Test\",\"sluong\":1,\"dgia\":0,\"thtien\":0,\"tlckhau\":0,\"stckhau\":0,\"tienthuegtgtgiam\":0,\"tthue\":0,\"tgtien\":0}]}],\"hoadon68_phi\":[{\"data\":[]}],\"is_hdcma\":1}]}'"
+			},
+			"response": []
+		},
+		{
+			"name": "Tạo Hóa Đơn /SaveListHoadon78 (api)",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear U2xRL3JnYitLN2JIakgyVno1ZmttMWpaUXl1d0V1S3JIaDU5Mm1yY1R0WT06NDMwMDM3Mjc3NTo2Mzg4Njk4MDA5MTcyNDU0MDc6VlA=;VP;vi"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"editmode\": 1,\r\n    \"data\": [\r\n        {\r\n            \"cctbao_id\": \"14a0cd2c-2bf5-4f24-b7d3-ab5d3e61e96a\",\r\n            \"nlap\": \"2025-07-01 00:00\",\r\n            \"shdon\": \"\",\r\n            \"khieu\": \"2C25TAA\",\r\n            \"sdhang\": \"\",\r\n            \"hddckptquan\": 0,\r\n            \"dvtte\": \"VND\",\r\n            \"docngoaitetv\": 0,\r\n            \"tgia\": \"1\",\r\n            \"htttoan\": \"Tiền mặt/Chuyển khoản\",\r\n            \"stknban\": \"\",\r\n            \"tnhban\": \"\",\r\n            \"mchang\": \"\",\r\n            \"tchang\": \"\",\r\n            \"tudongtinhtien\": 1,\r\n            \"giamthuebanhang20\": 0,\r\n            \"mnmua\": \"\",\r\n            \"mst\": \"\",\r\n            \"tnmua\": \"\",\r\n            \"email\": \"\",\r\n            \"ten\": \"\",\r\n            \"dchi\": \"\",\r\n            \"mdvqhnsach_mua\": \"\",\r\n            \"stknmua\": \"\",\r\n            \"tnhmua\": \"\",\r\n            \"cmndmua\": \"   212881713\",\r\n            \"shchieu\": \"\",\r\n            \"sdtnmua\": \"\",\r\n            \"is_save_customer_info\": 0,\r\n            \"textGhiChu\": \"test trong dó thì ta có \",\r\n            \"tgtcthue10\": 0,\r\n            \"tgtcthue5\": 0,\r\n            \"tgtcthue0\": 0,\r\n            \"tgtcthuek\": 0,\r\n            \"tgtcthuekct\": 0,\r\n            \"tgtcthuekkk\": 0,\r\n            \"ttcktmai10\": 0,\r\n            \"ttcktmai5\": 0,\r\n            \"ttcktmai0\": 0,\r\n            \"ttcktmaik\": 0,\r\n            \"ttcktmaikct\": 0,\r\n            \"ttcktmaikkk\": 0,\r\n            \"tgtthue10\": 0,\r\n            \"tgtthue5\": 0,\r\n            \"tgtthue0\": 0,\r\n            \"tgtthuek\": 0,\r\n            \"tgtthuekct\": 0,\r\n            \"tgtthuekkk\": 0,\r\n            \"tgtttbso10\": 0,\r\n            \"tgtttbso5\": 0,\r\n            \"tgtttbso0\": 0,\r\n            \"tgtttbsok\": 0,\r\n            \"tgtttbsokct\": 0,\r\n            \"tgtttbsokkk\": 0,\r\n            \"ttcktmai\": 0,\r\n            \"tgtcthue\": 0,\r\n            \"tgtthue\": 0,\r\n            \"tgtttbso\": 0,\r\n            \"tkcktmn\": 0,\r\n            \"tgtphi\": 0,\r\n            \"tienthuegtgtgiam\": 0,\r\n            \"tgtkhac\": 0,\r\n            \"tgtttbso_last\": 0,\r\n            \"tgtttbchu\": \"Không đồng.\",\r\n            \"hoadon68_khac\": [\r\n                {\r\n                    \"data\": []\r\n                }\r\n            ],\r\n            \"details\": [\r\n                {\r\n                    \"data\": [\r\n                        {\r\n                            \"id\": 1751352298646,\r\n                            \"stt\": 1,\r\n                            \"ma\": \"\",\r\n                            \"kmai\": \"1\",\r\n                            \"tiletienthuegtgtgiam\": \"0\",\r\n                            \"ten\": \"Test\",\r\n                            \"sluong\": 1,\r\n                            \"dgia\": 0,\r\n                            \"thtien\": 0,\r\n                            \"tlckhau\": 0,\r\n                            \"stckhau\": 0,\r\n                            \"tienthuegtgtgiam\": 0,\r\n                            \"tthue\": 0,\r\n                            \"tgtien\": 0\r\n                        }\r\n                    ]\r\n                }\r\n            ],\r\n            \"hoadon68_phi\": [\r\n                {\r\n                    \"data\": []\r\n                }\r\n            ],\r\n            \"is_hdcma\": 1\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{api_url}}/Invoice68/SaveListHoadon78",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Invoice68",
+						"SaveListHoadon78"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Invoice68/hoadonSaveChange' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -H 'Content-type: application/json' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; _ga_8KNV1X0RXF=GS2.1.s1751352296$o14$g0$t1751352296$j60$l0$h0; appCookie={%22access_token%22:%22aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=%22%2C%22refresh_token%22:%22ecad71e7-8c2a-44d0-bbf7-016169e9dd7a%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751352300}' \\\r\n  -H 'Origin: https://4300372775.mobifoneinvoice.vn' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  --data-raw '{\"editmode\":1,\"data\":[{\"cctbao_id\":\"14a0cd2c-2bf5-4f24-b7d3-ab5d3e61e96a\",\"nlap\":\"2025-07-01 00:00\",\"shdon\":\"\",\"khieu\":\"2C25TAA\",\"sdhang\":\"\",\"hddckptquan\":0,\"dvtte\":\"VND\",\"docngoaitetv\":0,\"tgia\":\"1\",\"htttoan\":\"Tiền mặt/Chuyển khoản\",\"stknban\":\"\",\"tnhban\":\"\",\"mchang\":\"\",\"tchang\":\"\",\"tudongtinhtien\":1,\"giamthuebanhang20\":0,\"mnmua\":\"\",\"mst\":\"\",\"tnmua\":\"\",\"email\":\"\",\"ten\":\"\",\"dchi\":\"\",\"mdvqhnsach_mua\":\"\",\"stknmua\":\"\",\"tnhmua\":\"\",\"cmndmua\":\"\",\"shchieu\":\"\",\"sdtnmua\":\"\",\"is_save_customer_info\":0,\"textGhiChu\":\"test trong dó thì ta có \",\"tgtcthue10\":0,\"tgtcthue5\":0,\"tgtcthue0\":0,\"tgtcthuek\":0,\"tgtcthuekct\":0,\"tgtcthuekkk\":0,\"ttcktmai10\":0,\"ttcktmai5\":0,\"ttcktmai0\":0,\"ttcktmaik\":0,\"ttcktmaikct\":0,\"ttcktmaikkk\":0,\"tgtthue10\":0,\"tgtthue5\":0,\"tgtthue0\":0,\"tgtthuek\":0,\"tgtthuekct\":0,\"tgtthuekkk\":0,\"tgtttbso10\":0,\"tgtttbso5\":0,\"tgtttbso0\":0,\"tgtttbsok\":0,\"tgtttbsokct\":0,\"tgtttbsokkk\":0,\"ttcktmai\":0,\"tgtcthue\":0,\"tgtthue\":0,\"tgtttbso\":0,\"tkcktmn\":0,\"tgtphi\":0,\"tienthuegtgtgiam\":0,\"tgtkhac\":0,\"tgtttbso_last\":0,\"tgtttbchu\":\"Không đồng.\",\"hoadon68_khac\":[{\"data\":[]}],\"details\":[{\"data\":[{\"id\":1751352298646,\"stt\":1,\"ma\":\"\",\"kmai\":\"1\",\"tiletienthuegtgtgiam\":\"0\",\"ten\":\"Test\",\"sluong\":1,\"dgia\":0,\"thtien\":0,\"tlckhau\":0,\"stckhau\":0,\"tienthuegtgtgiam\":0,\"tthue\":0,\"tgtien\":0}]}],\"hoadon68_phi\":[{\"data\":[]}],\"is_hdcma\":1}]}'"
+			},
+			"response": []
+		},
+		{
+			"name": "Sinh Số Hóa Đơn /DuyetHoaDon",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"data\": [\r\n        {\r\n            \"lsthdon_id\": [\r\n                \"c7040ec2-8996-4829-b42a-4f793eaf7951\"\r\n            ]\r\n        }\r\n    ],\r\n    \"status\": \"Chờ sinh số\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{api_url}}/Invoice68/DuyetHoaDon",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Invoice68",
+						"DuyetHoaDon"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Invoice68/DuyetHoaDon' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -H 'Content-Type: application/json' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; appCookie={%22access_token%22:%22aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=%22%2C%22refresh_token%22:%22ecad71e7-8c2a-44d0-bbf7-016169e9dd7a%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751352300}; _ga_8KNV1X0RXF=GS2.1.s1751352296$o14$g1$t1751354410$j60$l0$h0' \\\r\n  -H 'Origin: https://4300372775.mobifoneinvoice.vn' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  --data-raw '{\"data\":[{\"lsthdon_id\":[\"c7040ec2-8996-4829-b42a-4f793eaf7951\"]}],\"status\":\"Chờ sinh số\"}'"
+			},
+			"response": []
+		},
+		{
+			"name": "In hóa đơn (id hóa đơn)",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP"
+					}
+				],
+				"url": {
+					"raw": "{{api_url}}/Invoice68/inHoadon?id=f9031cb4-44c3-4ba0-8e5d-73e1d025936f&type=PDF&inchuyendoi=false",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Invoice68",
+						"inHoadon"
+					],
+					"query": [
+						{
+							"key": "id",
+							"value": "f9031cb4-44c3-4ba0-8e5d-73e1d025936f"
+						},
+						{
+							"key": "type",
+							"value": "PDF"
+						},
+						{
+							"key": "inchuyendoi",
+							"value": "false"
+						}
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Invoice68/inHoadon?id=3b3a19bc-a295-4d79-872d-02a5970979fa&type=PDF&inchuyendoi=false' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -H 'Content-type: application/json' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; appCookie={%22access_token%22:%22aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=%22%2C%22refresh_token%22:%22ecad71e7-8c2a-44d0-bbf7-016169e9dd7a%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751352300}; _ga_8KNV1X0RXF=GS2.1.s1751352296$o14$g1$t1751353639$j59$l0$h0' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"'"
+			},
+			"response": []
+		},
+		{
+			"name": "Xóa hóa đơn /hoadonXoaNhieu (Chờ Sinh Số)",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"data\": [\r\n        {\r\n            \"hdon_id\": \"3b3a19bc-a295-4d79-872d-02a5970979fa\",\r\n            \"cctbao_id\": \"14a0cd2c-2bf5-4f24-b7d3-ab5d3e61e96a\",\r\n            \"hdlket_id\": null,\r\n            \"tthai\": \"Chờ sinh số\",\r\n            \"tthdon\": 0,\r\n            \"khieu\": \"2C25TAA\",\r\n            \"shdon\": null,\r\n            \"tdlap\": \"2025-07-01T14:05:47.949127\",\r\n            \"dvtte\": \"VND\",\r\n            \"tgia\": 1,\r\n            \"gchu\": null,\r\n            \"tnmua\": \"\",\r\n            \"mnmua\": \"\",\r\n            \"ten\": \"\",\r\n            \"mst\": \"\",\r\n            \"dchi\": \"\",\r\n            \"email\": \"\",\r\n            \"sdtnmua\": \"\",\r\n            \"stknmua\": \"\",\r\n            \"htttoan\": \"Tiền mặt/Chuyển khoản\",\r\n            \"stknban\": \"\",\r\n            \"sbmat\": \"f411f6a\",\r\n            \"mdvi\": \"VP\",\r\n            \"nglap\": \"4300372775\",\r\n            \"nlap\": \"2025-07-01T14:05:48\",\r\n            \"ngsua\": null,\r\n            \"nsua\": null,\r\n            \"tgtcthue\": 0,\r\n            \"tgtthue\": 0,\r\n            \"ttcktmai\": 0,\r\n            \"tgtttbso\": 0,\r\n            \"tgtttbchu\": \"Không đồng.\",\r\n            \"dlqrcode\": null,\r\n            \"sdhang\": \"\",\r\n            \"shdon1\": null,\r\n            \"mccqthue\": null,\r\n            \"ngky\": null,\r\n            \"nky\": null,\r\n            \"signature\": null,\r\n            \"hthdbtthe\": null,\r\n            \"tdlhdbtthe\": null,\r\n            \"khmshdbtthe\": null,\r\n            \"khhdbtthe\": null,\r\n            \"shdbtthe\": null,\r\n            \"tgtphi\": 0,\r\n            \"tgtcthue0\": 0,\r\n            \"tgtthue0\": 0,\r\n            \"ttcktmai0\": 0,\r\n            \"tgtttbso0\": 0,\r\n            \"tgtcthue5\": 0,\r\n            \"tgtthue5\": 0,\r\n            \"ttcktmai5\": 0,\r\n            \"tgtttbso5\": 0,\r\n            \"tgtcthue10\": 0,\r\n            \"tgtthue10\": 0,\r\n            \"ttcktmai10\": 0,\r\n            \"tgtttbso10\": 0,\r\n            \"tgtcthuekct\": 0,\r\n            \"tgtthuekct\": 0,\r\n            \"ttcktmaikct\": 0,\r\n            \"tgtttbsokct\": 0,\r\n            \"tgtcthuekkk\": 0,\r\n            \"tgtthuekkk\": 0,\r\n            \"ttcktmaikkk\": 0,\r\n            \"tgtttbsokkk\": 0,\r\n            \"tgtphi0\": null,\r\n            \"tgtphi5\": null,\r\n            \"tgtphi10\": null,\r\n            \"tgtphikct\": null,\r\n            \"tgtphikkk\": null,\r\n            \"lhdon\": null,\r\n            \"lddnbo\": null,\r\n            \"tnvchuyen\": null,\r\n            \"ptvchuyen\": null,\r\n            \"dckhoxuat\": null,\r\n            \"dckhonhap\": null,\r\n            \"tennguoinhanhang\": null,\r\n            \"mstnguoinhanhang\": null,\r\n            \"phongban\": null,\r\n            \"veviec\": null,\r\n            \"sohopdong\": null,\r\n            \"hdon68_id_lk\": null,\r\n            \"mtdiep_cqt\": null,\r\n            \"mtdiep_gui\": null,\r\n            \"tthdon_old\": null,\r\n            \"hdon_id_old\": null,\r\n            \"is_hdcma\": 1,\r\n            \"hdon_ghichu\": null,\r\n            \"tthdon_original\": 0,\r\n            \"kygui_cqt\": 0,\r\n            \"hdktngay\": null,\r\n            \"tnhban\": \"\",\r\n            \"tnhmua\": \"\",\r\n            \"hddckptquan\": false,\r\n            \"sbke\": null,\r\n            \"faxban\": null,\r\n            \"webban\": null,\r\n            \"sqdbants\": null,\r\n            \"nqdbants\": null,\r\n            \"cqqdbants\": null,\r\n            \"htbants\": null,\r\n            \"cmndmua\": \"\",\r\n            \"hdvc\": null,\r\n            \"hvtnxhang\": null,\r\n            \"hdktso\": null,\r\n            \"nbke\": null,\r\n            \"ddvchden\": null,\r\n            \"tgvchdtu\": null,\r\n            \"tgvchdden\": null,\r\n            \"sdtban\": null,\r\n            \"tkcktmn\": 0,\r\n            \"tgtttbso_last\": 0,\r\n            \"mdvqhnsach_mua\": \"\",\r\n            \"mdvqhnsach_ban\": null,\r\n            \"stbao\": null,\r\n            \"ntbao\": null,\r\n            \"kmai\": null,\r\n            \"tgtcthuek\": 0,\r\n            \"tgtthuek\": 0,\r\n            \"ttcktmaik\": 0,\r\n            \"tgtttbsok\": 0,\r\n            \"error_status\": null,\r\n            \"issendmail\": false,\r\n            \"docngoaitetv\": false,\r\n            \"giamthuebanhang20\": false,\r\n            \"tienthuegtgtgiam\": 0,\r\n            \"lhdclquan\": null,\r\n            \"khmshdclquan\": null,\r\n            \"khhdclquan\": null,\r\n            \"shdclquan\": null,\r\n            \"nlhdclquan\": null,\r\n            \"tiletienthuegtgtgiam\": null,\r\n            \"tgtkhac\": 0,\r\n            \"thdon\": null,\r\n            \"qtich\": null,\r\n            \"cnctru\": null,\r\n            \"ngccmnd\": null,\r\n            \"nccmnd\": null,\r\n            \"ktnhap\": null,\r\n            \"thang\": null,\r\n            \"nam\": null,\r\n            \"msbl_tncn\": null,\r\n            \"tlkthu\": null,\r\n            \"loaihd\": 1,\r\n            \"cmnd\": null,\r\n            \"dvtinh\": null,\r\n            \"hdtndinh\": null,\r\n            \"hdckhau\": null,\r\n            \"kdbhbbuoc\": null,\r\n            \"ktnhapstr\": null,\r\n            \"cnkctru\": null,\r\n            \"tudongtinhtien\": 1,\r\n            \"tgtkcthue\": null,\r\n            \"tthang\": null,\r\n            \"dthang\": null,\r\n            \"ttthanhtoan\": null,\r\n            \"orderid\": null,\r\n            \"signing\": 0,\r\n            \"shchieu\": \"\",\r\n            \"mchang\": \"\",\r\n            \"tchang\": \"\",\r\n            \"kttndkh\": null,\r\n            \"tthdon_id\": \"5750bca1-91b8-4cf3-8f52-3bc5f5ede3c9\",\r\n            \"mtthdon\": 0,\r\n            \"ttthdon\": \"Gốc\",\r\n            \"mtthdon_cqt\": 0,\r\n            \"id\": \"3b3a19bc-a295-4d79-872d-02a5970979fa\",\r\n            \"ttissendmail\": null,\r\n            \"tterror_status\": null,\r\n            \"ttudongtinhtien\": \"Có\",\r\n            \"ord\": null,\r\n            \"checksobangke\": null,\r\n            \"khmbl\": null,\r\n            \"stt\": 1,\r\n            \"$sub\": \"<div></div>\",\r\n            \"chon\": true\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{api_url}}/Invoice68/hoadonXoaNhieu",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Invoice68",
+						"hoadonXoaNhieu"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Invoice68/hoadonXoaNhieu' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -H 'Content-type: application/json' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; appCookie={%22access_token%22:%22aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=%22%2C%22refresh_token%22:%22ecad71e7-8c2a-44d0-bbf7-016169e9dd7a%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751352300}; _ga_8KNV1X0RXF=GS2.1.s1751352296$o14$g1$t1751354066$j60$l0$h0' \\\r\n  -H 'Origin: https://4300372775.mobifoneinvoice.vn' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  --data-raw '{\"data\":[{\"hdon_id\":\"3b3a19bc-a295-4d79-872d-02a5970979fa\",\"cctbao_id\":\"14a0cd2c-2bf5-4f24-b7d3-ab5d3e61e96a\",\"hdlket_id\":null,\"tthai\":\"Chờ sinh số\",\"tthdon\":0,\"khieu\":\"2C25TAA\",\"shdon\":null,\"tdlap\":\"2025-07-01T14:05:47.949127\",\"dvtte\":\"VND\",\"tgia\":1,\"gchu\":null,\"tnmua\":\"\",\"mnmua\":\"\",\"ten\":\"\",\"mst\":\"\",\"dchi\":\"\",\"email\":\"\",\"sdtnmua\":\"\",\"stknmua\":\"\",\"htttoan\":\"Tiền mặt/Chuyển khoản\",\"stknban\":\"\",\"sbmat\":\"f411f6a\",\"mdvi\":\"VP\",\"nglap\":\"4300372775\",\"nlap\":\"2025-07-01T14:05:48\",\"ngsua\":null,\"nsua\":null,\"tgtcthue\":0,\"tgtthue\":0,\"ttcktmai\":0,\"tgtttbso\":0,\"tgtttbchu\":\"Không đồng.\",\"dlqrcode\":null,\"sdhang\":\"\",\"shdon1\":null,\"mccqthue\":null,\"ngky\":null,\"nky\":null,\"signature\":null,\"hthdbtthe\":null,\"tdlhdbtthe\":null,\"khmshdbtthe\":null,\"khhdbtthe\":null,\"shdbtthe\":null,\"tgtphi\":0,\"tgtcthue0\":0,\"tgtthue0\":0,\"ttcktmai0\":0,\"tgtttbso0\":0,\"tgtcthue5\":0,\"tgtthue5\":0,\"ttcktmai5\":0,\"tgtttbso5\":0,\"tgtcthue10\":0,\"tgtthue10\":0,\"ttcktmai10\":0,\"tgtttbso10\":0,\"tgtcthuekct\":0,\"tgtthuekct\":0,\"ttcktmaikct\":0,\"tgtttbsokct\":0,\"tgtcthuekkk\":0,\"tgtthuekkk\":0,\"ttcktmaikkk\":0,\"tgtttbsokkk\":0,\"tgtphi0\":null,\"tgtphi5\":null,\"tgtphi10\":null,\"tgtphikct\":null,\"tgtphikkk\":null,\"lhdon\":null,\"lddnbo\":null,\"tnvchuyen\":null,\"ptvchuyen\":null,\"dckhoxuat\":null,\"dckhonhap\":null,\"tennguoinhanhang\":null,\"mstnguoinhanhang\":null,\"phongban\":null,\"veviec\":null,\"sohopdong\":null,\"hdon68_id_lk\":null,\"mtdiep_cqt\":null,\"mtdiep_gui\":null,\"tthdon_old\":null,\"hdon_id_old\":null,\"is_hdcma\":1,\"hdon_ghichu\":null,\"tthdon_original\":0,\"kygui_cqt\":0,\"hdktngay\":null,\"tnhban\":\"\",\"tnhmua\":\"\",\"hddckptquan\":false,\"sbke\":null,\"faxban\":null,\"webban\":null,\"sqdbants\":null,\"nqdbants\":null,\"cqqdbants\":null,\"htbants\":null,\"cmndmua\":\"\",\"hdvc\":null,\"hvtnxhang\":null,\"hdktso\":null,\"nbke\":null,\"ddvchden\":null,\"tgvchdtu\":null,\"tgvchdden\":null,\"sdtban\":null,\"tkcktmn\":0,\"tgtttbso_last\":0,\"mdvqhnsach_mua\":\"\",\"mdvqhnsach_ban\":null,\"stbao\":null,\"ntbao\":null,\"kmai\":null,\"tgtcthuek\":0,\"tgtthuek\":0,\"ttcktmaik\":0,\"tgtttbsok\":0,\"error_status\":null,\"issendmail\":false,\"docngoaitetv\":false,\"giamthuebanhang20\":false,\"tienthuegtgtgiam\":0,\"lhdclquan\":null,\"khmshdclquan\":null,\"khhdclquan\":null,\"shdclquan\":null,\"nlhdclquan\":null,\"tiletienthuegtgtgiam\":null,\"tgtkhac\":0,\"thdon\":null,\"qtich\":null,\"cnctru\":null,\"ngccmnd\":null,\"nccmnd\":null,\"ktnhap\":null,\"thang\":null,\"nam\":null,\"msbl_tncn\":null,\"tlkthu\":null,\"loaihd\":1,\"cmnd\":null,\"dvtinh\":null,\"hdtndinh\":null,\"hdckhau\":null,\"kdbhbbuoc\":null,\"ktnhapstr\":null,\"cnkctru\":null,\"tudongtinhtien\":1,\"tgtkcthue\":null,\"tthang\":null,\"dthang\":null,\"ttthanhtoan\":null,\"orderid\":null,\"signing\":0,\"shchieu\":\"\",\"mchang\":\"\",\"tchang\":\"\",\"kttndkh\":null,\"tthdon_id\":\"5750bca1-91b8-4cf3-8f52-3bc5f5ede3c9\",\"mtthdon\":0,\"ttthdon\":\"Gốc\",\"mtthdon_cqt\":0,\"id\":\"3b3a19bc-a295-4d79-872d-02a5970979fa\",\"ttissendmail\":null,\"tterror_status\":null,\"ttudongtinhtien\":\"Có\",\"ord\":null,\"checksobangke\":null,\"khmbl\":null,\"stt\":1,\"$sub\":\"<div></div>\",\"chon\":true}]}'"
+			},
+			"response": []
+		},
+		{
+			"name": "Xóa Hóa Đơn /hoadonXoaNhieu (Chờ Ký)",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"data\": [\r\n        {\r\n            \"hdon_id\": \"c7040ec2-8996-4829-b42a-4f793eaf7951\",\r\n            \"cctbao_id\": \"14a0cd2c-2bf5-4f24-b7d3-ab5d3e61e96a\",\r\n            \"hdlket_id\": null,\r\n            \"tthai\": \"Chờ ký\",\r\n            \"tthdon\": 0,\r\n            \"khieu\": \"2C25TAA\",\r\n            \"shdon\": \"1850\",\r\n            \"tdlap\": \"2025-07-01T14:19:59.41327\",\r\n            \"dvtte\": \"VND\",\r\n            \"tgia\": 1,\r\n            \"gchu\": null,\r\n            \"tnmua\": \"\",\r\n            \"mnmua\": \"\",\r\n            \"ten\": \"\",\r\n            \"mst\": \"\",\r\n            \"dchi\": \"\",\r\n            \"email\": \"\",\r\n            \"sdtnmua\": \"\",\r\n            \"stknmua\": \"\",\r\n            \"htttoan\": \"Tiền mặt/Chuyển khoản\",\r\n            \"stknban\": \"\",\r\n            \"sbmat\": \"61f72d2\",\r\n            \"mdvi\": \"VP\",\r\n            \"nglap\": \"4300372775\",\r\n            \"nlap\": \"2025-07-01T14:19:59\",\r\n            \"ngsua\": null,\r\n            \"nsua\": null,\r\n            \"tgtcthue\": 0,\r\n            \"tgtthue\": 0,\r\n            \"ttcktmai\": 0,\r\n            \"tgtttbso\": 0,\r\n            \"tgtttbchu\": \"Không đồng.\",\r\n            \"dlqrcode\": null,\r\n            \"sdhang\": \"\",\r\n            \"shdon1\": null,\r\n            \"mccqthue\": null,\r\n            \"ngky\": null,\r\n            \"nky\": null,\r\n            \"signature\": null,\r\n            \"hthdbtthe\": null,\r\n            \"tdlhdbtthe\": null,\r\n            \"khmshdbtthe\": null,\r\n            \"khhdbtthe\": null,\r\n            \"shdbtthe\": null,\r\n            \"tgtphi\": 0,\r\n            \"tgtcthue0\": 0,\r\n            \"tgtthue0\": 0,\r\n            \"ttcktmai0\": 0,\r\n            \"tgtttbso0\": 0,\r\n            \"tgtcthue5\": 0,\r\n            \"tgtthue5\": 0,\r\n            \"ttcktmai5\": 0,\r\n            \"tgtttbso5\": 0,\r\n            \"tgtcthue10\": 0,\r\n            \"tgtthue10\": 0,\r\n            \"ttcktmai10\": 0,\r\n            \"tgtttbso10\": 0,\r\n            \"tgtcthuekct\": 0,\r\n            \"tgtthuekct\": 0,\r\n            \"ttcktmaikct\": 0,\r\n            \"tgtttbsokct\": 0,\r\n            \"tgtcthuekkk\": 0,\r\n            \"tgtthuekkk\": 0,\r\n            \"ttcktmaikkk\": 0,\r\n            \"tgtttbsokkk\": 0,\r\n            \"tgtphi0\": null,\r\n            \"tgtphi5\": null,\r\n            \"tgtphi10\": null,\r\n            \"tgtphikct\": null,\r\n            \"tgtphikkk\": null,\r\n            \"lhdon\": null,\r\n            \"lddnbo\": null,\r\n            \"tnvchuyen\": null,\r\n            \"ptvchuyen\": null,\r\n            \"dckhoxuat\": null,\r\n            \"dckhonhap\": null,\r\n            \"tennguoinhanhang\": null,\r\n            \"mstnguoinhanhang\": null,\r\n            \"phongban\": null,\r\n            \"veviec\": null,\r\n            \"sohopdong\": null,\r\n            \"hdon68_id_lk\": null,\r\n            \"mtdiep_cqt\": null,\r\n            \"mtdiep_gui\": null,\r\n            \"tthdon_old\": null,\r\n            \"hdon_id_old\": null,\r\n            \"is_hdcma\": 1,\r\n            \"hdon_ghichu\": null,\r\n            \"tthdon_original\": 0,\r\n            \"kygui_cqt\": 0,\r\n            \"hdktngay\": null,\r\n            \"tnhban\": \"\",\r\n            \"tnhmua\": \"\",\r\n            \"hddckptquan\": false,\r\n            \"sbke\": null,\r\n            \"faxban\": null,\r\n            \"webban\": null,\r\n            \"sqdbants\": null,\r\n            \"nqdbants\": null,\r\n            \"cqqdbants\": null,\r\n            \"htbants\": null,\r\n            \"cmndmua\": \"\",\r\n            \"hdvc\": null,\r\n            \"hvtnxhang\": null,\r\n            \"hdktso\": null,\r\n            \"nbke\": null,\r\n            \"ddvchden\": null,\r\n            \"tgvchdtu\": null,\r\n            \"tgvchdden\": null,\r\n            \"sdtban\": null,\r\n            \"tkcktmn\": 0,\r\n            \"tgtttbso_last\": 0,\r\n            \"mdvqhnsach_mua\": \"\",\r\n            \"mdvqhnsach_ban\": null,\r\n            \"stbao\": null,\r\n            \"ntbao\": null,\r\n            \"kmai\": null,\r\n            \"tgtcthuek\": 0,\r\n            \"tgtthuek\": 0,\r\n            \"ttcktmaik\": 0,\r\n            \"tgtttbsok\": 0,\r\n            \"error_status\": null,\r\n            \"issendmail\": false,\r\n            \"docngoaitetv\": false,\r\n            \"giamthuebanhang20\": false,\r\n            \"tienthuegtgtgiam\": 0,\r\n            \"lhdclquan\": null,\r\n            \"khmshdclquan\": null,\r\n            \"khhdclquan\": null,\r\n            \"shdclquan\": null,\r\n            \"nlhdclquan\": null,\r\n            \"tiletienthuegtgtgiam\": null,\r\n            \"tgtkhac\": 0,\r\n            \"thdon\": null,\r\n            \"qtich\": null,\r\n            \"cnctru\": null,\r\n            \"ngccmnd\": null,\r\n            \"nccmnd\": null,\r\n            \"ktnhap\": null,\r\n            \"thang\": null,\r\n            \"nam\": null,\r\n            \"msbl_tncn\": null,\r\n            \"tlkthu\": null,\r\n            \"loaihd\": 1,\r\n            \"cmnd\": null,\r\n            \"dvtinh\": null,\r\n            \"hdtndinh\": null,\r\n            \"hdckhau\": null,\r\n            \"kdbhbbuoc\": null,\r\n            \"ktnhapstr\": null,\r\n            \"cnkctru\": null,\r\n            \"tudongtinhtien\": 1,\r\n            \"tgtkcthue\": null,\r\n            \"tthang\": null,\r\n            \"dthang\": null,\r\n            \"ttthanhtoan\": null,\r\n            \"orderid\": null,\r\n            \"signing\": 0,\r\n            \"shchieu\": \"\",\r\n            \"mchang\": \"\",\r\n            \"tchang\": \"\",\r\n            \"kttndkh\": null,\r\n            \"tthdon_id\": \"5750bca1-91b8-4cf3-8f52-3bc5f5ede3c9\",\r\n            \"mtthdon\": 0,\r\n            \"ttthdon\": \"Gốc\",\r\n            \"mtthdon_cqt\": 0,\r\n            \"id\": \"c7040ec2-8996-4829-b42a-4f793eaf7951\",\r\n            \"ttissendmail\": null,\r\n            \"tterror_status\": null,\r\n            \"ttudongtinhtien\": \"Có\",\r\n            \"ord\": 1850,\r\n            \"checksobangke\": null,\r\n            \"khmbl\": null,\r\n            \"stt\": 1,\r\n            \"$sub\": \"<div></div>\",\r\n            \"chon\": true\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{api_url}}/Invoice68/hoadonXoaNhieu",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Invoice68",
+						"hoadonXoaNhieu"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Invoice68/hoadonXoaNhieu' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -H 'Content-type: application/json' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; appCookie={%22access_token%22:%22aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=%22%2C%22refresh_token%22:%22ecad71e7-8c2a-44d0-bbf7-016169e9dd7a%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751352300}; _ga_8KNV1X0RXF=GS2.1.s1751352296$o14$g1$t1751354702$j60$l0$h0' \\\r\n  -H 'Origin: https://4300372775.mobifoneinvoice.vn' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  --data-raw '{\"data\":[{\"hdon_id\":\"c7040ec2-8996-4829-b42a-4f793eaf7951\",\"cctbao_id\":\"14a0cd2c-2bf5-4f24-b7d3-ab5d3e61e96a\",\"hdlket_id\":null,\"tthai\":\"Chờ ký\",\"tthdon\":0,\"khieu\":\"2C25TAA\",\"shdon\":\"1850\",\"tdlap\":\"2025-07-01T14:19:59.41327\",\"dvtte\":\"VND\",\"tgia\":1,\"gchu\":null,\"tnmua\":\"\",\"mnmua\":\"\",\"ten\":\"\",\"mst\":\"\",\"dchi\":\"\",\"email\":\"\",\"sdtnmua\":\"\",\"stknmua\":\"\",\"htttoan\":\"Tiền mặt/Chuyển khoản\",\"stknban\":\"\",\"sbmat\":\"61f72d2\",\"mdvi\":\"VP\",\"nglap\":\"4300372775\",\"nlap\":\"2025-07-01T14:19:59\",\"ngsua\":null,\"nsua\":null,\"tgtcthue\":0,\"tgtthue\":0,\"ttcktmai\":0,\"tgtttbso\":0,\"tgtttbchu\":\"Không đồng.\",\"dlqrcode\":null,\"sdhang\":\"\",\"shdon1\":null,\"mccqthue\":null,\"ngky\":null,\"nky\":null,\"signature\":null,\"hthdbtthe\":null,\"tdlhdbtthe\":null,\"khmshdbtthe\":null,\"khhdbtthe\":null,\"shdbtthe\":null,\"tgtphi\":0,\"tgtcthue0\":0,\"tgtthue0\":0,\"ttcktmai0\":0,\"tgtttbso0\":0,\"tgtcthue5\":0,\"tgtthue5\":0,\"ttcktmai5\":0,\"tgtttbso5\":0,\"tgtcthue10\":0,\"tgtthue10\":0,\"ttcktmai10\":0,\"tgtttbso10\":0,\"tgtcthuekct\":0,\"tgtthuekct\":0,\"ttcktmaikct\":0,\"tgtttbsokct\":0,\"tgtcthuekkk\":0,\"tgtthuekkk\":0,\"ttcktmaikkk\":0,\"tgtttbsokkk\":0,\"tgtphi0\":null,\"tgtphi5\":null,\"tgtphi10\":null,\"tgtphikct\":null,\"tgtphikkk\":null,\"lhdon\":null,\"lddnbo\":null,\"tnvchuyen\":null,\"ptvchuyen\":null,\"dckhoxuat\":null,\"dckhonhap\":null,\"tennguoinhanhang\":null,\"mstnguoinhanhang\":null,\"phongban\":null,\"veviec\":null,\"sohopdong\":null,\"hdon68_id_lk\":null,\"mtdiep_cqt\":null,\"mtdiep_gui\":null,\"tthdon_old\":null,\"hdon_id_old\":null,\"is_hdcma\":1,\"hdon_ghichu\":null,\"tthdon_original\":0,\"kygui_cqt\":0,\"hdktngay\":null,\"tnhban\":\"\",\"tnhmua\":\"\",\"hddckptquan\":false,\"sbke\":null,\"faxban\":null,\"webban\":null,\"sqdbants\":null,\"nqdbants\":null,\"cqqdbants\":null,\"htbants\":null,\"cmndmua\":\"\",\"hdvc\":null,\"hvtnxhang\":null,\"hdktso\":null,\"nbke\":null,\"ddvchden\":null,\"tgvchdtu\":null,\"tgvchdden\":null,\"sdtban\":null,\"tkcktmn\":0,\"tgtttbso_last\":0,\"mdvqhnsach_mua\":\"\",\"mdvqhnsach_ban\":null,\"stbao\":null,\"ntbao\":null,\"kmai\":null,\"tgtcthuek\":0,\"tgtthuek\":0,\"ttcktmaik\":0,\"tgtttbsok\":0,\"error_status\":null,\"issendmail\":false,\"docngoaitetv\":false,\"giamthuebanhang20\":false,\"tienthuegtgtgiam\":0,\"lhdclquan\":null,\"khmshdclquan\":null,\"khhdclquan\":null,\"shdclquan\":null,\"nlhdclquan\":null,\"tiletienthuegtgtgiam\":null,\"tgtkhac\":0,\"thdon\":null,\"qtich\":null,\"cnctru\":null,\"ngccmnd\":null,\"nccmnd\":null,\"ktnhap\":null,\"thang\":null,\"nam\":null,\"msbl_tncn\":null,\"tlkthu\":null,\"loaihd\":1,\"cmnd\":null,\"dvtinh\":null,\"hdtndinh\":null,\"hdckhau\":null,\"kdbhbbuoc\":null,\"ktnhapstr\":null,\"cnkctru\":null,\"tudongtinhtien\":1,\"tgtkcthue\":null,\"tthang\":null,\"dthang\":null,\"ttthanhtoan\":null,\"orderid\":null,\"signing\":0,\"shchieu\":\"\",\"mchang\":\"\",\"tchang\":\"\",\"kttndkh\":null,\"tthdon_id\":\"5750bca1-91b8-4cf3-8f52-3bc5f5ede3c9\",\"mtthdon\":0,\"ttthdon\":\"Gốc\",\"mtthdon_cqt\":0,\"id\":\"c7040ec2-8996-4829-b42a-4f793eaf7951\",\"ttissendmail\":null,\"tterror_status\":null,\"ttudongtinhtien\":\"Có\",\"ord\":1850,\"checksobangke\":null,\"khmbl\":null,\"stt\":1,\"$sub\":\"<div></div>\",\"chon\":true}]}'"
+			},
+			"response": []
+		},
+		{
+			"name": "Lấy Loại Ký Số /GetSignType",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP"
+					}
+				],
+				"url": {
+					"raw": "{{api_url}}/Invoice68/GetSignType",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Invoice68",
+						"GetSignType"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Invoice68/GetSignType' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -H 'Content-Type: application/json' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; appCookie={%22access_token%22:%22aFRuZUFGVHBEVyt4Y013VTBydmo1Y2dvcThkL2VIdUJ1M2JBVmk5L0ljVT06NDMwMDM3Mjc3NTo2Mzg4Njk3NDM1MzA2OTIzNTI6VlA=%22%2C%22refresh_token%22:%22ecad71e7-8c2a-44d0-bbf7-016169e9dd7a%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751352300}; _ga_8KNV1X0RXF=GS2.1.s1751352296$o14$g1$t1751354410$j60$l0$h0' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"'"
+			},
+			"response": []
+		},
+		{
+			"name": "Lấy thông tin đơn vị /GetInfoCompany",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "{{api_url}}/System/GetInfoCompany",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"System",
+						"GetInfoCompany"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/System/GetInfoCompany' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear VU1yY0IwOFIwVmtEenVGcEszeU9idHVWaDVPa3MrRWJlZ2NzUFhOMFhNST06QURNSU5JU1RSQVRPUjo2Mzg4Njk3OTU1MTM3NTQ0OTk6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; appCookie={%22access_token%22:%22VU1yY0IwOFIwVmtEenVGcEszeU9idHVWaDVPa3MrRWJlZ2NzUFhOMFhNST06QURNSU5JU1RSQVRPUjo2Mzg4Njk3OTU1MTM3NTQ0OTk6VlA=%22%2C%22refresh_token%22:%22262ab03f-d981-43cf-9f90-443456c4a685%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%22ADMINISTRATOR%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%22576ad54a-49f6-41f6-bc26-7cad72315a5d%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:true%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751357498}; _ga_8KNV1X0RXF=GS2.1.s1751356817$o15$g1$t1751359370$j59$l0$h0' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"'"
+			},
+			"response": []
+		},
+		{
+			"name": "Email - Hàm gởi mail (api) /AutoSendInvoiceByEmail",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP;vi"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": \"bc0b9e8d-fade-4b85-abb2-7611b6987f60\",\r\n    \"nguoinhan\": \"\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{api_url}}/Invoice68/AutoSendInvoiceByEmail",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Invoice68",
+						"AutoSendInvoiceByEmail"
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Invoice68/SendInvoiceByEmail' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear Y3VxRk54V2w5cElJbDdwUFpBSkpzMEtZTnkyTzVlYkZQOVh5aW0veU1vWT06NDMwMDM3Mjc3NTo2Mzg4NzA0OTAyNTQ1OTcyNDg6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -H 'Content-type: application/json' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; appCookie={%22access_token%22:%22Y3VxRk54V2w5cElJbDdwUFpBSkpzMEtZTnkyTzVlYkZQOVh5aW0veU1vWT06NDMwMDM3Mjc3NTo2Mzg4NzA0OTAyNTQ1OTcyNDg6VlA=%22%2C%22refresh_token%22:%228f090771-d92a-4c44-925a-6fef4453c6e6%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751426972}; _ga_8KNV1X0RXF=GS2.1.s1751426024$o18$g1$t1751427825$j60$l0$h0' \\\r\n  -H 'Origin: https://4300372775.mobifoneinvoice.vn' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"' \\\r\n  --data-raw $'{\"inv_invoiceauth_id\":\"bc0b9e8d-fade-4b85-abb2-7611b6987f60\",\"id\":\"bc0b9e8d-fade-4b85-abb2-7611b6987f60\",\"type\":\"Gửi hóa đơn\",\"lst_email\":[],\"hdon68\":1,\"nguoi_gui\":\"mobi-invoice@mobifone.vn\",\"alias\":\"TRƯỜNG ĐẠI HỌC PHẠM VĂN ĐỒNG\",\"mat_khau\":\"Mbf@2020\",\"nguoinhan\":\"hieu2906090@gmail.com\",\"bcc\":\"\",\"tieude\":\"Thông báo xuất hóa đơn điện tử\",\"his_email\":\"2\",\"noidung\":\"<p><strong>Đơn vị xuất h&oacute;a đơn: <span style=\\\\\"color:#0066ff\\\\\">TRƯỜNG ĐẠI HỌC PHẠM VĂN ĐỒNG</span><br />\\\\nM&atilde; số thuế đơn vị xuất: <span style=\\\\\"color:#0066ff\\\\\">4300372775</span><br />\\\\nĐiện thoại li&ecirc;n hệ:&nbsp;<span style=\\\\\"color:#0066ff\\\\\">0255.3828324</span></strong><br />\\\\n_ _ _ _&nbsp;</p>\\\\n\\\\n<p><strong>K&iacute;nh gửi:&nbsp;<span style=\\\\\"color:#0066ff\\\\\">L&ecirc; T&ocirc;n Danh</span></strong><br />\\\\n<strong>MobiFone Invoice xin gửi đến qu&yacute; kh&aacute;ch h&oacute;a đơn điện tử với nội dung như sau:</strong></p>\\\\n\\\\n<ul>\\\\n\\\\t<li><strong>Mẫu số:&nbsp; &nbsp;2</strong></li>\\\\n\\\\t<li><strong>K&yacute; hiệu: C25TAA</strong></li>\\\\n\\\\t<li><strong>Ng&agrave;y h&oacute;a đơn: 01/07/2025</strong></li>\\\\n\\\\t<li><strong>Số h&oacute;a đơn: 1850</strong></li>\\\\n</ul>\\\\n\\\\n<p><strong>Th&ocirc;ng tin tra cứu:</strong></p>\\\\n\\\\n<ul>\\\\n\\\\t<li>M&atilde; đơn vị: <strong>4300372775</strong></li>\\\\n\\\\t<li>M&atilde; bảo mật:<strong> 6548357</strong></li>\\\\n\\\\t<li>Tra cứu tại: <a href=\\\\\"http://tracuuhoadon.mobifoneinvoice.vn\\\\\"><span style=\\\\\"color:#0033ff\\\\\"><u><strong><em>tracuuhoadon.mobifoneinvoice.vn</em></strong></u></span></a></li>\\\\n</ul>\\\\n\\\\n<p><span style=\\\\\"color:#ff0000\\\\\"><em>Qu&yacute; kh&aacute;ch lưu &yacute;, đ&acirc;y l&agrave; email tự động từ hệ thống h&oacute;a đơn điện tử Tổng C&ocirc;ng ty Viễn th&ocirc;ng MobiFone, vui l&ograve;ng kh&ocirc;ng trả lời lại email n&agrave;y\\u0021</em></span></p>\\\\n\\\\n<p>Xin ch&acirc;n th&agrave;nh cảm ơn sự hợp t&aacute;c v&agrave; tin d&ugrave;ng của Qu&yacute; kh&aacute;ch h&agrave;ng.<br />\\\\n<strong>Tr&acirc;n trọng ./.</strong></p>\\\\n\"}'"
+			},
+			"response": []
+		},
+		{
+			"name": "Email - Check hóa đơn đã gởi email hay chưa",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bear {{token}};VP;vi"
+					}
+				],
+				"url": {
+					"raw": "{{api_url}}/Invoice/InvoiceHistorySendEmail?inv_invoiceauth_id=f9031cb4-44c3-4ba0-8e5d-73e1d025936f",
+					"host": [
+						"{{api_url}}"
+					],
+					"path": [
+						"Invoice",
+						"InvoiceHistorySendEmail"
+					],
+					"query": [
+						{
+							"key": "inv_invoiceauth_id",
+							"value": "f9031cb4-44c3-4ba0-8e5d-73e1d025936f"
+						}
+					]
+				},
+				"description": "Generated from cURL: curl 'https://4300372775.mobifoneinvoice.vn/api/Invoice/InvoiceHistorySendEmail?inv_invoiceauth_id=f9031cb4-44c3-4ba0-8e5d-73e1d025936f' \\\r\n  -H 'Accept: */*' \\\r\n  -H 'Accept-Language: en-US,en;q=0.9' \\\r\n  -H 'Authorization: Bear Y3VxRk54V2w5cElJbDdwUFpBSkpzMEtZTnkyTzVlYkZQOVh5aW0veU1vWT06NDMwMDM3Mjc3NTo2Mzg4NzA0OTAyNTQ1OTcyNDg6VlA=;VP;vi' \\\r\n  -H 'Connection: keep-alive' \\\r\n  -b '_ga=GA1.1.409053638.1750730914; UqZBpD3n3iPIDwJU=v1UtQIg8yc1vt; appCookie={%22access_token%22:%22Y3VxRk54V2w5cElJbDdwUFpBSkpzMEtZTnkyTzVlYkZQOVh5aW0veU1vWT06NDMwMDM3Mjc3NTo2Mzg4NzA0OTAyNTQ1OTcyNDg6VlA=%22%2C%22refresh_token%22:%228f090771-d92a-4c44-925a-6fef4453c6e6%22%2C%22expires_in%22:86400%2C%22token_type%22:%22Bearer%22%2C%22scope%22:null%2C%22username%22:%224300372775%22%2C%22language%22:%22vi%22%2C%22ma_dvcs%22:%22VP%22%2C%22wb_user_id%22:%2238e27b13-484b-460d-a64d-88548968d2ae%22%2C%22noti_sso%22:%220%22%2C%22notes_sso%22:%220%22%2C%22notify%22:%220%22%2C%22is_link_sso%22:false%2C%22is_weak_pass%22:false%2C%22timestamp%22:1751426972}; _ga_8KNV1X0RXF=GS2.1.s1751426024$o18$g1$t1751427825$j60$l0$h0' \\\r\n  -H 'Referer: https://4300372775.mobifoneinvoice.vn/' \\\r\n  -H 'Sec-Fetch-Dest: empty' \\\r\n  -H 'Sec-Fetch-Mode: cors' \\\r\n  -H 'Sec-Fetch-Site: same-origin' \\\r\n  -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36' \\\r\n  -H 'sec-ch-ua: \"Not)A;Brand\";v=\"8\", \"Chromium\";v=\"138\", \"Google Chrome\";v=\"138\"' \\\r\n  -H 'sec-ch-ua-mobile: ?0' \\\r\n  -H 'sec-ch-ua-platform: \"Windows\"'"
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "token",
+			"value": "ckhvbmQ4Tm1GQWpNRTU1TnlXZW4wTC9FZDRYeVlNZFNzcnZZRW1xb0p5az06NDMwMDMyNTcwNDo2Mzg4NzQ3OTU1MDY5MDMxNjQ6VlA=",
+			"type": "default"
+		},
+		{
+			"key": "api_url",
+			"value": "https://4300325704.mobifoneinvoice.vn/api",
+			"type": "string"
+		}
+	]
+}

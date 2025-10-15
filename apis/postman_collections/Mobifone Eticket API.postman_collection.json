@@ -1,0 +1,416 @@
+{
+	"info": {
+		"_postman_id": "8449dd26-e6be-4a57-aa85-862fd862d163",
+		"name": "Mobifone Eticket API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "1141811",
+		"_collection_link": "https://mobifone3psp.postman.co/workspace/mobifone3_psp~613daf3d-2972-4236-be97-dec1275c1484/collection/1141811-8449dd26-e6be-4a57-aa85-862fd862d163?action=share&source=collection_link&creator=1141811"
+	},
+	"item": [
+		{
+			"name": "Chuyen Eticket Lvl dieu phoi",
+			"request": {
+				"method": "PATCH",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"title\": \"HOTLINEGPS_983892476_HĐĐT\",\r\n    \"product_id\": \"DxrnX3z9L7wBReV4\",\r\n    \"state_id\": \"XbPW7awNkzl83LD6\",\r\n    \"priority_id\": \"39n0Z12OZGKERJgW\",\r\n    \"category_id\": \"NxOpZowo9GmjKqdR\",\r\n    \"customer_id\": \"p5WZaw8Qa7zljMgO\",\r\n    \"user_id\": \"vZqe8Az3Krz7Nm9Y\",\r\n    \"require_id\": \"k68WRze8vjw1qVge\",\r\n    \"description\": \"<p>KH muốn lập chứng từ khấu trừ thuế thu nhập cá nhân. MST: 4101643572, ultra 107670646 90333. SĐT liên hệ KH: 983892476. </p><p>(8717).</p>\",\r\n    \"source_id\": \"NxOpZowo9GmjKqdR\",\r\n    \"fileIds\": []\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://eticket.mobifone.vn/eticket-api/api/v1/tickets/M7L5PzYye8zOJdrl",
+					"protocol": "https",
+					"host": [
+						"eticket",
+						"mobifone",
+						"vn"
+					],
+					"path": [
+						"eticket-api",
+						"api",
+						"v1",
+						"tickets",
+						"M7L5PzYye8zOJdrl"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Filter assignee",
+			"protocolProfileBehavior": {
+				"disabledSystemHeaders": {
+					"host": true
+				}
+			},
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_ga_XLMDVMZ58P=GS1.1.1734659250.1.1.1734659338.0.0.0; _ga_THM7V7BPZJ=GS1.1.1734659250.1.1.1734659338.60.0.1706770358; _ga_QTDV2TM2FK=GS1.1.1734659251.1.1.1734659338.0.0.0; _ga_4QCLFG2W1T=GS1.1.1734659251.1.1.1734659338.0.0.0; _ga_5GLK95471D=GS1.1.1735700482.3.1.1735702322.0.0.0; twk_uuid_6144083425797d7a89ff686a=%7B%22uuid%22%3A%221.70i4OyqaIL76XEu5hrFsxXCOmnxrNymKk5sZP81sDJbXqJDxmacBCJsOYZCBqmeKQSdqn5DWGU1srh47vMTB4JWeJC0tTg7vB3x7T3RhyE7rSMikvdjM%22%2C%22version%22%3A3%2C%22domain%22%3A%22mobifone.vn%22%2C%22ts%22%3A1736598287911%7D; _ga_Y7M8ZFFTXR=GS1.1.1736598286.1.1.1736598355.0.0.0; _ga_264T1DGNX1=GS1.1.1736759932.2.1.1736760021.60.0.0; _ga_M951NFJ18B=GS1.1.1739032301.11.1.1739032321.40.0.0; _ga_CPG30RHT1Y=GS1.1.1739032321.9.1.1739032369.12.0.0; _ga_0FHV7C6Y4E=GS1.1.1740195109.1.1.1740195145.0.0.0; _ga=GA1.2.2135174074.1734244387; _gid=GA1.2.1415471447.1743580527; _fbp=fb.1.1743580527168.964676849467954418; _ga_RDF9ZC96R8=GS1.2.1743646602.6.1.1743649779.60.0.0; token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtb2JpZm9uZSIsImlhdCI6MTc0MzY1MDIwOSwiZXhwIjoxNzQzNzM2NjA5LCJ1c2VybmFtZSI6ImhpZXUucXVhbmciLCJ1c2VydHlwZSI6ImN1c3RvbWVyIiwidGVuYW50Y29kZSI6Im1vYmlmb25lIiwicHJvZHVjdENvZGUiOlsibXNhbGUiLCJ0aWNrZXQiXX0.JG4jhzGsXC52fPplmIHUibPg8woMwucIyhBvfn2X9qQ",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Host",
+						"value": "eticket.mobifone.vn",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "Referer",
+						"value": "https://eticket.mobifone.vn/eticket/admin/ticket-management/view-ticket/Jxe0mwAmAMwonZBM",
+						"type": "text",
+						"disabled": true
+					},
+					{
+						"key": "User-Agent",
+						"value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36",
+						"type": "text",
+						"disabled": true
+					}
+				],
+				"url": {
+					"raw": "https://eticket.mobifone.vn/eticket-api/api/v1/users?status=1&data_context=filter_assignee&name=&limit=10&ticket_id=Jxe0mwAmAMwonZBM",
+					"protocol": "https",
+					"host": [
+						"eticket",
+						"mobifone",
+						"vn"
+					],
+					"path": [
+						"eticket-api",
+						"api",
+						"v1",
+						"users"
+					],
+					"query": [
+						{
+							"key": "status",
+							"value": "1"
+						},
+						{
+							"key": "data_context",
+							"value": "filter_assignee"
+						},
+						{
+							"key": "name",
+							"value": ""
+						},
+						{
+							"key": "limit",
+							"value": "10"
+						},
+						{
+							"key": "ticket_id",
+							"value": "Jxe0mwAmAMwonZBM"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get eticket today",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://eticket.mobifone.vn/eticket-api/api/v1/tickets?fromDate=2025-04-02T17:00:00.000Z&toDate=2025-04-03T16:59:59.999Z&customer_id=&department_id=&require_id=&state_id=&category_id=&priority_id=&user_id=&product_id=&source_id=&ticket_type=&quick_filter_type=&creator_department_id=&state=total_tickets&orderBy=created_at&sortedBy=desc&limit=100&page=1&sortBy=desc&orderBy=created_at&start_time=2025-04-02T17:00:00.000Z&end_time=2025-04-03T16:59:59.999Z",
+					"protocol": "https",
+					"host": [
+						"eticket",
+						"mobifone",
+						"vn"
+					],
+					"path": [
+						"eticket-api",
+						"api",
+						"v1",
+						"tickets"
+					],
+					"query": [
+						{
+							"key": "fromDate",
+							"value": "2025-04-02T17:00:00.000Z"
+						},
+						{
+							"key": "toDate",
+							"value": "2025-04-03T16:59:59.999Z"
+						},
+						{
+							"key": "customer_id",
+							"value": ""
+						},
+						{
+							"key": "department_id",
+							"value": ""
+						},
+						{
+							"key": "require_id",
+							"value": ""
+						},
+						{
+							"key": "state_id",
+							"value": ""
+						},
+						{
+							"key": "category_id",
+							"value": ""
+						},
+						{
+							"key": "priority_id",
+							"value": ""
+						},
+						{
+							"key": "user_id",
+							"value": ""
+						},
+						{
+							"key": "product_id",
+							"value": ""
+						},
+						{
+							"key": "source_id",
+							"value": ""
+						},
+						{
+							"key": "ticket_type",
+							"value": ""
+						},
+						{
+							"key": "quick_filter_type",
+							"value": ""
+						},
+						{
+							"key": "creator_department_id",
+							"value": ""
+						},
+						{
+							"key": "state",
+							"value": "total_tickets"
+						},
+						{
+							"key": "orderBy",
+							"value": "created_at"
+						},
+						{
+							"key": "sortedBy",
+							"value": "desc"
+						},
+						{
+							"key": "limit",
+							"value": "100"
+						},
+						{
+							"key": "page",
+							"value": "1"
+						},
+						{
+							"key": "sortBy",
+							"value": "desc"
+						},
+						{
+							"key": "orderBy",
+							"value": "created_at"
+						},
+						{
+							"key": "start_time",
+							"value": "2025-04-02T17:00:00.000Z"
+						},
+						{
+							"key": "end_time",
+							"value": "2025-04-03T16:59:59.999Z"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Rp_Get etickets by status",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://eticket.mobifone.vn/eticket-api/api/v1/tickets-by-status?limit=0&fromDate=2025-04-02T17:00:00.000Z&toDate=2025-04-03T16:59:59.999Z&search=&quick_filter_type=&customer_id=&department_id=&require_id=&state_id=&category_id=&priority_id=&user_id=&product_id=&source_id=&ticket_type=&creator_department_id=",
+					"protocol": "https",
+					"host": [
+						"eticket",
+						"mobifone",
+						"vn"
+					],
+					"path": [
+						"eticket-api",
+						"api",
+						"v1",
+						"tickets-by-status"
+					],
+					"query": [
+						{
+							"key": "limit",
+							"value": "0"
+						},
+						{
+							"key": "fromDate",
+							"value": "2025-04-02T17:00:00.000Z"
+						},
+						{
+							"key": "toDate",
+							"value": "2025-04-03T16:59:59.999Z"
+						},
+						{
+							"key": "search",
+							"value": ""
+						},
+						{
+							"key": "quick_filter_type",
+							"value": ""
+						},
+						{
+							"key": "customer_id",
+							"value": ""
+						},
+						{
+							"key": "department_id",
+							"value": ""
+						},
+						{
+							"key": "require_id",
+							"value": ""
+						},
+						{
+							"key": "state_id",
+							"value": ""
+						},
+						{
+							"key": "category_id",
+							"value": ""
+						},
+						{
+							"key": "priority_id",
+							"value": ""
+						},
+						{
+							"key": "user_id",
+							"value": ""
+						},
+						{
+							"key": "product_id",
+							"value": ""
+						},
+						{
+							"key": "source_id",
+							"value": ""
+						},
+						{
+							"key": "ticket_type",
+							"value": ""
+						},
+						{
+							"key": "creator_department_id",
+							"value": ""
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get eticket detail",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get eticket activity logs",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get eticket category",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Get eticket category detail",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "token",
+			"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJtb2JpZm9uZSIsImlhdCI6MTc0MzY1MDIwOSwiZXhwIjoxNzQzNzM2NjA5LCJ1c2VybmFtZSI6ImhpZXUucXVhbmciLCJ1c2VydHlwZSI6ImN1c3RvbWVyIiwidGVuYW50Y29kZSI6Im1vYmlmb25lIiwicHJvZHVjdENvZGUiOlsibXNhbGUiLCJ0aWNrZXQiXX0.JG4jhzGsXC52fPplmIHUibPg8woMwucIyhBvfn2X9qQ",
+			"type": "string"
+		}
+	]
+}

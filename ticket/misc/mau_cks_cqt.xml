@@ -1,0 +1,215 @@
+<xs:schema id="NewDataSet" targetNamespace="http://www.w3.org/2000/09/xmldsig#" xmlns:mstns="http://www.w3.org/2000/09/xmldsig#" xmlns="http://www.w3.org/2000/09/xmldsig#" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" attributeFormDefault="qualified" elementFormDefault="qualified" msdata:schemafragmentcount="2">
+  <xs:element name="Signature">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="KeyInfo" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="X509Data" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="X509SubjectName" type="xs:string" />
+                    <xs:element name="X509Certificate" type="xs:string" />
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Object" minOccurs="0" maxOccurs="unbounded">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SignatureProperties" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="SignatureProperty" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="SigningTime" type="xs:string" />
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="HDon" form="unqualified">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="DLQRCode" form="unqualified" type="xs:string" minOccurs="0" />
+              <xs:element name="MCCQT" form="unqualified" type="xs:string" minOccurs="0" />
+              <xs:element name="DLHDon" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="TTChung" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="PBan" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="THDon" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="KHMSHDon" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="KHHDon" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="SHDon" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="MHSo" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="NLap" form="unqualified" type="xs:date" minOccurs="0" />
+                          <xs:element name="SBKe" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="NBKe" form="unqualified" type="xs:date" minOccurs="0" />
+                          <xs:element name="DVTTe" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="TGia" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="HTTToan" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="MSTDVNUNLHDon" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="TDVNUNLHDon" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="DCDVNUNLHDon" form="unqualified" type="xs:string" minOccurs="0" />
+                          <xs:element name="HDDCKPTQuan" form="unqualified" type="xs:string" minOccurs="0" />
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="NDHDon" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="NBan" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Ten" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="MST" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="MDVQHNSach" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="STKNHang" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="TNHang" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="DCTDTu" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="SDThoai" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="Fax" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="Website" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="DChi" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="SQDinh" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="NQDinh" form="unqualified" type="xs:date" minOccurs="0" />
+                                <xs:element name="CQBHQDinh" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="HTBan" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="LDDNBo" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="HDKTSo" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="HDKTNgay" form="unqualified" type="xs:date" minOccurs="0" />
+                                <xs:element name="TNVChuyen" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="PTVChuyen" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="HVTNXHang" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="HDSo" form="unqualified" type="xs:string" minOccurs="0" />
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="NMua" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="Ten" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="MST" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="TNHang" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="MKHang" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="SDThoai" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="DCTDTu" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="STKNHang" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="DChi" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="HVTNMHang" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="TGVCHDTu" form="unqualified" type="xs:date" minOccurs="0" />
+                                <xs:element name="TGVCHDDen" form="unqualified" type="xs:date" minOccurs="0" />
+                                <xs:element name="HVTNNHang" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="CMND" form="unqualified" type="xs:string" minOccurs="0" />
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="DSHHDVu" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="HHDVu" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="TChat" form="unqualified" type="xs:string" minOccurs="0" />
+                                      <xs:element name="STT" form="unqualified" type="xs:string" minOccurs="0" />
+                                      <xs:element name="MHHDVu" form="unqualified" type="xs:string" minOccurs="0" />
+                                      <xs:element name="THHDVu" form="unqualified" type="xs:string" minOccurs="0" />
+                                      <xs:element name="DVTinh" form="unqualified" type="xs:string" minOccurs="0" />
+                                      <xs:element name="SLuong" form="unqualified" type="xs:decimal" minOccurs="0" />
+                                      <xs:element name="DGia" form="unqualified" type="xs:decimal" minOccurs="0" />
+                                      <xs:element name="TLCKhau" form="unqualified" type="xs:string" minOccurs="0" />
+                                      <xs:element name="STCKhau" form="unqualified" type="xs:string" minOccurs="0" />
+                                      <xs:element name="ThTien" form="unqualified" type="xs:decimal" minOccurs="0" />
+                                      <xs:element name="TSuat" form="unqualified" type="xs:string" minOccurs="0" />
+                                      <xs:element name="tgtien" form="unqualified" type="xs:string" minOccurs="0" />
+                                      <xs:element name="tthue" form="unqualified" type="xs:string" minOccurs="0" />
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element name="TToan" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="TgTCThue" form="unqualified" type="xs:decimal" minOccurs="0" />
+                                <xs:element name="TgTThue" form="unqualified" type="xs:decimal" minOccurs="0" />
+                                <xs:element name="DSLPhi" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="TTCKTMai" form="unqualified" type="xs:decimal" minOccurs="0" />
+                                <xs:element name="TgTTTBSo" form="unqualified" type="xs:decimal" minOccurs="0" />
+                                <xs:element name="TgTTTBChu" form="unqualified" type="xs:string" minOccurs="0" />
+                                <xs:element name="THTTLTSuat" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                                  <xs:complexType>
+                                    <xs:sequence>
+                                      <xs:element name="LTSuat" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                                        <xs:complexType>
+                                          <xs:sequence>
+                                            <xs:element name="TSuat" form="unqualified" type="xs:string" minOccurs="0" />
+                                            <xs:element name="ThTien" form="unqualified" type="xs:decimal" minOccurs="0" />
+                                            <xs:element name="TThue" form="unqualified" type="xs:decimal" minOccurs="0" />
+                                          </xs:sequence>
+                                        </xs:complexType>
+                                      </xs:element>
+                                    </xs:sequence>
+                                  </xs:complexType>
+                                </xs:element>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element name="TTKhac" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element name="TTin" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="TTruong" form="unqualified" type="xs:string" />
+                                <xs:element name="KDLieu" form="unqualified" type="xs:string" />
+                                <xs:element name="DLieu" form="unqualified" type="xs:string" />
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element name="DSCKS" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element name="CQT" form="unqualified" minOccurs="0" maxOccurs="unbounded">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element ref="mstns:Signature" />
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
